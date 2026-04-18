@@ -189,6 +189,11 @@ body {
   border-bottom: 1px solid #ddd;
 }
 
+.call-us {
+  background-color: #3a00cc;
+  color: white;
+}
+
 /* Slider Section */
 .slider {
   position: relative;
