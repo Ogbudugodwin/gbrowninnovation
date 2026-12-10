@@ -16,7 +16,7 @@ body {
   left: 0;
   width: 100%;
   z-index: 1001;
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px 20px;
   font-size: 14px;
@@ -47,7 +47,7 @@ body {
 
 .btn.small.outline {
   background-color: white;
-  color: #3a00cc;
+  color: #A9682A;
 }
 
 .btn.small {
@@ -112,14 +112,14 @@ body {
 
 .nav-links .active a {
   text-decoration: underline;
-  text-decoration-color: #3a00cc;
+  text-decoration-color: #A9682A;
   text-decoration-thickness: 3px;
   text-underline-offset: 6px;
 }
 
 /* Call us box */
 .call-us {
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px;
   border-radius: 3px;
@@ -286,7 +286,7 @@ body {
 
 .welcome-text h1 {
   font-size: 3rem;
-  color: #001f3f;
+  color: #A9682A;
   margin-bottom: 20px;
 }
 
@@ -300,7 +300,7 @@ body {
 /* CTA button */
 .cta-button {
   display: inline-block;
-  background: linear-gradient(to right, #0052cc, #0099ff);
+  background: linear-gradient(to right, #A9682A, #A9682A);
   color: white;
   padding: 12px 30px;
   border-radius: 50px;
@@ -308,11 +308,11 @@ body {
   font-weight: 600;
   font-size: 1rem;
   transition: background 0.3s ease, transform 0.2s ease;
-  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.3);
+  box-shadow: 0 4px 12px rgba(169, 104, 42, 0.3);
 }
 
 .cta-button:hover {
-  background: linear-gradient(to right, #003d99, #007acc);
+  background: linear-gradient(to right, #A9682A, #A9682A);
   transform: translateY(-2px);
 }
 
@@ -380,9 +380,9 @@ body {
   flex: 1 1 500px;
   text-align: center;
   padding: 30px 20px;
-  background-color: #f8fbff;
+  background-color: #ffffff;
   border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 82, 204, 0.05);
+  box-shadow: 0 0 10px rgba(169, 104, 42, 0.05);
 }
 
 .mv-icon img {
@@ -397,13 +397,13 @@ body {
 .mv-card h3 {
   margin-top: 20px;
   font-size: 1.6rem;
-  color: #001f3f;
+  color: #A9682A;
 }
 
 .mv-underline {
   width: 60px;
   height: 3px;
-  background: linear-gradient(to right, #0052cc, #0099ff);
+  background: linear-gradient(to right, #A9682A, #A9682A);
   margin: 10px auto 20px;
   border-radius: 2px;
 }
@@ -425,7 +425,7 @@ body {
 
 .mv-list li::before {
   content: "✔";
-  color: #0052cc;
+  color: #A9682A;
   position: absolute;
   left: 0;
   top: 0;
@@ -500,7 +500,7 @@ body {
 .services-image {
   flex: 1;
   min-width: 300px;
-  background: #f9f9ff;
+  background: #ffffff;
   /* light background like in uploaded image */
   border-radius: 20px;
   min-height: 400px;
@@ -524,7 +524,7 @@ body {
 .services-image::before {
   width: 150px;
   height: 150px;
-  background: #6c63ff;
+  background: #A9682A;
   top: -30px;
   left: -30px;
 }
@@ -532,7 +532,7 @@ body {
 .services-image::after {
   width: 100px;
   height: 100px;
-  background: orange;
+  background: #A9682A;
   bottom: -20px;
   right: -20px;
 }
@@ -566,7 +566,7 @@ body {
   width: 100px;
   height: 100px;
   margin: 0 auto 20px;
-  border: 10px solid #6c63ff;
+  border: 10px solid #A9682A;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -574,24 +574,24 @@ body {
   font-weight: bold;
   font-size: 20px;
   font-family: 'Poppins', sans-serif;
-  color: #6c63ff;
+  color: #A9682A;
   background: #fff;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .circle.orange {
-  border: 10px solid orange;
-  color: orange;
+  border: 10px solid #A9682A;
+  color: #A9682A;
 }
 
 .circle.green {
-  border: 10px solid green;
-  color: green;
+  border: 10px solid #A9682A;
+  color: #A9682A;
 }
 
 .circle.red {
-  border: 10px solid red;
-  color: red;
+  border: 10px solid #A9682A;
+  color: #A9682A;
 }
 
 h3 {
@@ -675,7 +675,7 @@ p {
 .services-image::before {
   width: 300px;
   height: 300px;
-  background: #6c63ff;
+  background: #A9682A;
   top: -40px;
   left: -50px;
 }
@@ -684,7 +684,7 @@ p {
 .services-image::after {
   width: 100px;
   height: 100px;
-  background: orange;
+  background: #A9682A;
   bottom: 20px;
   right: 30px;
 }
@@ -692,7 +692,7 @@ p {
 /* Extra floating elements around the image */
 .services-image .floating-shape {
   position: absolute;
-  background: green;
+  background: #A9682A;
   border-radius: 50%;
   opacity: 0.15;
 }
@@ -702,7 +702,7 @@ p {
   height: 60px;
   top: 50px;
   right: -20px;
-  background: #ff0000;
+  background: #A9682A;
 }
 
 .services-image .shape2 {
@@ -710,7 +710,7 @@ p {
   height: 40px;
   bottom: 80px;
   left: -10px;
-  background: #00ff88;
+  background: #A9682A;
 }
 
 .our-team-section {
@@ -723,20 +723,20 @@ p {
 .our-team-section .section-title {
   font-size: 36px;
   font-weight: 700;
-  color: #2d2451;
+  color: #A9682A;
   margin-bottom: 10px;
 }
 
 .our-team-section .sub-title {
   font-size: 24px;
   font-weight: 600;
-  color: #2d2451;
+  color: #A9682A;
   margin-bottom: 10px;
 }
 
 .our-team-section .description {
   font-size: 18px;
-  color: #6a6585;
+  color: #A9682A;
   margin-bottom: 40px;
   max-width: 800px;
   margin-left: auto;
@@ -773,8 +773,8 @@ p {
   bottom: 0;
   left: 0;
   right: 0;
-  background: rgba(0, 123, 255, 0.85);
-  /* Blue overlay */
+  background: rgba(169, 104, 42, 0.85);
+  /* #A9682A overlay */
   color: #fff;
   padding: 14px;
   text-align: center;
@@ -845,7 +845,7 @@ p {
 }
 
 .small-heading {
-  color: #6a6585;
+  color: #A9682A;
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 10px;
@@ -854,7 +854,7 @@ p {
 .main-heading {
   font-size: 32px;
   font-weight: 700;
-  color: #2d2451;
+  color: #A9682A;
   margin-bottom: 30px;
   line-height: 1.4;
 }
@@ -876,33 +876,33 @@ p {
 }
 
 .icon.purple {
-  background-color: #6a5acd;
+  background-color: #A9682A;
 }
 
 .icon.orange {
-  background-color: #ff8c00;
+  background-color: #A9682A;
 }
 
 .icon.green {
-  background-color: #32cd32;
+  background-color: #A9682A;
 }
 
 .feature-text h4 {
   font-size: 18px;
   font-weight: 700;
-  color: #2d2451;
+  color: #A9682A;
   margin-bottom: 5px;
 }
 
 .feature-text p {
   font-size: 16px;
-  color: #6a6585;
+  color: #A9682A;
 }
 
 .discover-button {
   display: inline-block;
   margin-top: 30px;
-  background-color: #6a5acd;
+  background-color: #A9682A;
   color: #fff;
   padding: 12px 24px;
   border-radius: 4px;
@@ -912,7 +912,7 @@ p {
 }
 
 .discover-button:hover {
-  background-color: #5a4abb;
+  background-color: #A9682A;
 }
 
 /* Responsive */
@@ -934,7 +934,7 @@ p {
 .curved-bg {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #0052cc 0%, #0099ff 100%);
+  background: linear-gradient(135deg, #A9682A 0%, #A9682A 100%);
   padding: 30px;
   clip-path: polygon(0 0, 100% 0, 100% 85%, 80% 100%, 20% 100%, 0 85%);
   /* This polygon creates a slanted bottom edge similar to your screenshot */
@@ -950,7 +950,7 @@ p {
 
 
 .testimonials-section {
-  background: linear-gradient(to bottom right, #f7f6ff, #f7f6ff);
+  background: linear-gradient(to bottom right, #ffffff, #ffffff);
   padding: 80px 20px;
   text-align: center;
   border-top-left-radius: 100px;
@@ -969,7 +969,7 @@ p {
 .testimonials-heading .dot {
   width: 8px;
   height: 8px;
-  background-color: #2c2c6c;
+  background-color: #A9682A;
   border-radius: 50%;
   display: inline-block;
   margin: 6px auto;
@@ -977,7 +977,7 @@ p {
 
 .testimonials-heading h2 {
   text-decoration: none;
-  color: #2c2c6c;
+  color: #A9682A;
   font-size: 32px;
   font-weight: 700;
   margin-bottom: 40px;
@@ -1048,14 +1048,14 @@ p {
 
 .community-text h3 {
   font-size: 26px;
-  color: #2c2c6c;
+  color: #A9682A;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
 .community-text h2 {
   font-size: 32px;
-  color: #2c2c6c;
+  color: #A9682A;
   font-weight: 800;
   margin-bottom: 20px;
 }
@@ -1080,7 +1080,7 @@ p {
 
 .social-icons a {
   display: inline-block;
-  background-color: #4e4ef1;
+  background-color: #A9682A;
   color: #fff;
   padding: 12px;
   margin-right: 10px;
@@ -1091,7 +1091,7 @@ p {
 }
 
 .social-icons a:hover {
-  background-color: #2c2c6c;
+  background-color: #A9682A;
 }
 
 .community-image {
@@ -1157,7 +1157,7 @@ p {
 }
 
 .newsletter-form button {
-  background: #7200ff;
+  background: #A9682A;
   color: white;
   border: none;
   padding: 10px 20px;
@@ -1260,7 +1260,7 @@ p {
 
 #closeModal {
   padding: 10px 30px;
-  background-color: #6428D3;
+  background-color: #A9682A;
   color: white;
   border: none;
   border-radius: 6px;
@@ -1271,9 +1271,9 @@ p {
 }
 
 #closeModal:hover {
-  background-color: #4e1fa6;
+  background-color: #A9682A;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(100, 40, 211, 0.3);
+  box-shadow: 0 4px 12px rgba(169, 104, 42, 0.3);
 }
 /* Modal Styles */
 .modal {
@@ -1311,7 +1311,7 @@ p {
 
 #closeModal {
   padding: 12px 35px;
-  background-color: #6428D3;
+  background-color: #A9682A;
   color: white;
   border: none;
   border-radius: 8px;
@@ -1322,7 +1322,7 @@ p {
 }
 
 #closeModal:hover {
-  background-color: #4e1fa6;
+  background-color: #A9682A;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(100, 40, 211, 0.3);
+  box-shadow: 0 4px 12px rgba(169, 104, 42, 0.3);
 }

@@ -8,7 +8,7 @@
 
   function showModal(message, isSuccess) {
     modalText.innerText = message;
-    modalText.style.color = isSuccess ? "green" : "red";
+    modalText.style.color = isSuccess ? "#A9682A" : "#000000";
     messageModal.classList.add("show");
   }
 

@@ -16,7 +16,7 @@ body {
   left: 0;
   width: 100%;
   z-index: 1001;
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px 20px;
   font-size: 14px;
@@ -47,7 +47,7 @@ body {
 
 .btn.small.outline {
   background-color: white;
-  color: #3a00cc;
+  color: #A9682A;
 }
 
 .btn.small {
@@ -112,14 +112,14 @@ body {
 
 .nav-links .active a {
   text-decoration: underline;
-  text-decoration-color: #3a00cc;
+  text-decoration-color: #A9682A;
   text-decoration-thickness: 3px;
   text-underline-offset: 6px;
 }
 
 /* Call us box */
 .call-us {
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px;
   border-radius: 3px;
@@ -220,12 +220,12 @@ body {
 }
 
 :root {
-  --primary-blue: #0056d2;
-  --secondary-blue: #007bff;
-  --light-blue: #e6f0ff;
+  --primary-blue: #A9682A;
+  --secondary-blue: #A9682A;
+  --light-blue: #ffffff;
   --white: #ffffff;
   --text-dark: #333333;
-  --accent-green: #28a745;
+  --accent-green: #A9682A;
   --font-main: 'Poppins', Arial, sans-serif;
 }
 
@@ -246,9 +246,9 @@ body::before {
   position: absolute;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at 10% 10%, rgba(0, 123, 255, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 30% 80%, rgba(40, 167, 69, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 70% 20%, rgba(0, 86, 210, 0.1) 0%, transparent 50%);
+  background: radial-gradient(circle at 10% 10%, rgba(169, 104, 42, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 30% 80%, rgba(169, 104, 42, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 70% 20%, rgba(169, 104, 42, 0.1) 0%, transparent 50%);
   background-size: 200px 200px;
   z-index: -1;
 }
@@ -262,7 +262,7 @@ body::before {
 .faq-heading {
   font-size: 2rem;
   font-weight: bold;
-  color: #6428D3;
+  color: #A9682A;
   margin-bottom: 15px;
   position: relative;
   display: inline-block;
@@ -273,7 +273,7 @@ body::before {
   display: block;
   width: 60px;
   height: 4px;
-  background: #ffcc00;
+  background: #A9682A;
   margin: 6px auto 0;
   border-radius: 2px;
 }
@@ -289,7 +289,7 @@ body::before {
 
 .faq-inline-btn {
   display: inline-block;
-  background: #6428D3;
+  background: #A9682A;
   color: #fff;
   padding: 6px 14px;
   /* smaller button */
@@ -300,7 +300,7 @@ body::before {
 }
 
 .faq-inline-btn:hover {
-  background: #4e1fb0;
+  background: #A9682A;
 }
 
 /* Responsive */
@@ -439,14 +439,14 @@ body::before {
 
 .community-text h3 {
   font-size: 26px;
-  color: #2c2c6c;
+  color: #A9682A;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
 .community-text h2 {
   font-size: 32px;
-  color: #2c2c6c;
+  color: #A9682A;
   font-weight: 800;
   margin-bottom: 20px;
 }
@@ -471,7 +471,7 @@ body::before {
 
 .social-icons a {
   display: inline-block;
-  background-color: #4e4ef1;
+  background-color: #A9682A;
   color: #fff;
   padding: 12px;
   margin-right: 10px;
@@ -482,7 +482,7 @@ body::before {
 }
 
 .social-icons a:hover {
-  background-color: #2c2c6c;
+  background-color: #A9682A;
 }
 
 .community-image {
@@ -548,7 +548,7 @@ body::before {
 }
 
 .newsletter-form button {
-  background: #7200ff;
+  background: #A9682A;
   color: white;
   border: none;
   padding: 10px 20px;
@@ -650,7 +650,7 @@ body::before {
 
 #closeModal {
   padding: 10px 30px;
-  background-color: #6428D3;
+  background-color: #A9682A;
   color: white;
   border: none;
   border-radius: 6px;
@@ -661,7 +661,7 @@ body::before {
 }
 
 #closeModal:hover {
-  background-color: #4e1fa6;
+  background-color: #A9682A;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(100, 40, 211, 0.3);
+  box-shadow: 0 4px 12px rgba(169, 104, 42, 0.3);
 }

@@ -16,7 +16,7 @@ body {
   left: 0;
   width: 100%;
   z-index: 1001;
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px 20px;
   font-size: 14px;
@@ -46,7 +46,7 @@ body {
 
 .btn.small.outline {
   background-color: white;
-  color: #3a00cc;
+  color: #A9682A;
 }
 
 .btn.small {
@@ -111,14 +111,14 @@ body {
 
 .nav-links .active a {
   text-decoration: underline;
-  text-decoration-color: #3a00cc;
+  text-decoration-color: #A9682A;
   text-decoration-thickness: 3px;
   text-underline-offset: 6px;
 }
 
 /* Call us box */
 .call-us {
-  background-color: #3a00cc;
+  background-color: #A9682A;
   color: white;
   padding: 10px;
   border-radius: 3px;
@@ -251,7 +251,7 @@ body {
 }
 
 .newsletter-form button {
-  background: #7200ff;
+  background: #A9682A;
   color: white;
   border: none;
   padding: 10px 20px;
